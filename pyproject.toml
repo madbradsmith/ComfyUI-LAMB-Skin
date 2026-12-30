@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-lamb-skin"
+description = "Stop fighting 200-node ComfyUI spaghetti. Wraps LTX-2.5, LTX-2.0 12-Tower, InfiniteTalk, Wan 2.2, Flux.1 Dev & FramePack into a clean Layer 1 Director's Deck + 1-click Layer 2 Manhattan PCB schematic. 100% free, MIT licensed."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/madbradsmith/ComfyUI-LAMB-Skin"
+Documentation = "https://lamb.developumaiengine.com/"
+"Bug Tracker" = "https://github.com/madbradsmith/ComfyUI-LAMB-Skin/issues"
+
+[tool.comfy]
+PublisherId = "madbrad-developumaiengine"
+DisplayName = "LAMB — ComfyUI Director's Deck & Workflow Skin Engine"
+Icon = "https://raw.githubusercontent.com/madbradsmith/ComfyUI-LAMB-Skin/main/assets/icon.png"

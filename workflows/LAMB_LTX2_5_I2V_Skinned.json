@@ -235,8 +235,6 @@
         }
       ],
       "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.30.0",
         "previewExposures": []
       },
       "widgets_values": [

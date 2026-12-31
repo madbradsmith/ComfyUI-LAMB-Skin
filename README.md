@@ -33,7 +33,7 @@ Restart ComfyUI, then drag any `.json` file from `workflows/` onto your ComfyUI 
 
 ---
 
-## Included Nodes (4)
+## Included Nodes (5)
 
 | Node Key | Display Name | What It Does |
 |---|---|---|
@@ -41,6 +41,7 @@ Restart ComfyUI, then drag any `.json` file from `workflows/` onto your ComfyUI 
 | `DirectorGateStoryboard` | Director's Gate Storyboard Grid | Assembles multi-shot coverage grids (`4x3`, `4x2`, `3x2`, `2x2`, `2x1`, `1x1`). |
 | `LAMBDirectorDeck` | LAMB Director's Deck (Layer 1 — 12-Shot Console) | Single-screen 4x3 clickable console that live-syncs straight into all 12 towers below. |
 | `LAMBDailiesWall` | LAMB Dailies Output Wall (Layer 1 — Live Monitor) | Live 4x3 dailies wall synced to your tower outputs at 100% zoom. |
+| `LAMBWorkflowSkin` | LAMB Workflow Skin (Layer 1 — Universal Console) | Universal HTML/CSS Layer 1 console wrapper for any ComfyUI workflow (e.g. LTX-2.5 I2V). |
 
 ---
 

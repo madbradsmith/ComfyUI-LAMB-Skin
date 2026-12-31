@@ -12,6 +12,7 @@ LAMB wraps heavyweight video, lip-sync, and image pipelines behind a crisp **Lay
 
 - **Live Workflow Library (Designed like ComfyUI):** https://lamb.developumaiengine.com/
 - **EVOLUM Studio (Old-School A/B-Roll NLE Editing Suite):** https://evolumstudio.com/
+- **Optional Support (Keep the Free Tools Going):** https://gofund.me/ae4cf69de
 
 ---
 
@@ -53,6 +54,14 @@ All 6 workflows live right inside [`workflows/`](workflows/):
 4. `LAMB_Wan2_2_I2V_2Card_Console.json` — **Wan 2.2 I2V 2-Card Console**
 5. `LAMB_Flux1_Dev_2Card_Console.json` — **Flux.1 Dev 2-Card Console**
 6. `LAMB_FramePack_60s_Action_Console.json` — **FramePack 60s Action Console**
+
+---
+
+## Optional Support
+
+LAMB and all skinned workflows are **100% free and MIT licensed** — zero paywalls, zero Patreon gates. If this saves you time on real shoots and you want to help keep the lights on while my agents and I build more free open-source tools, optional gratuity/support lives here:
+
+👉 **https://gofund.me/ae4cf69de**
 
 ---
 
